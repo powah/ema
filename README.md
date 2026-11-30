@@ -12,7 +12,7 @@ python3 -m http.server 8000 --directory dist
 
 Atverk http://localhost:8000.
 
-Pamokų turinys yra `dist/lessons.js`, kontrolinio užduotys – `dist/exam.js`, o mokymosi eiga ir pažangos saugojimas – `dist/app.js`.
+Pamokų pagrindiniai duomenys ir virtualūs bandymai yra `dist/lessons.js`. Išsamūs paaiškinimai, išspręsti pavyzdžiai ir papildomos užduotys – `dist/study-material.js`. Kontrolinio užduotys yra `dist/exam.js`, o mokymosi eiga ir pažangos saugojimas – `dist/app.js`.
 
 Pažanga saugoma naršyklėje (localStorage) ir šiuo metu nesinchronizuojama su kitais įrenginiais.
 

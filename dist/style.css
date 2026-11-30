@@ -5,3 +5,28 @@
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .heroFormula{font:italic clamp(1.8rem,3.3vw,2.6rem)/1.25 Georgia,serif;color:#dafa94;margin:1rem 0}.blueprint>p{font-size:.94rem;color:#e2e6f4}
+.study-nav{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.75rem 0 1rem}
+.study-nav button{background:#edf1fc;border:1px solid #d5ddef;color:#354ca2;font-weight:600;font-size:.88rem;padding:.45rem .7rem}
+.theory-section{padding:1.4rem 0;border-top:1px solid var(--border);scroll-margin-top:1rem}
+.theory-section h3{font-size:1.35rem;margin:0 0 .65rem}
+.theory-section p,.study li{line-height:1.75}
+.table-wrap{overflow-x:auto;margin:1rem 0}
+.study table{width:100%;border-collapse:collapse;font-size:.94rem;text-align:left}
+.study th,.study td{padding:.75rem .85rem;border-bottom:1px solid var(--border);vertical-align:top}
+.study th{background:#edf1fc;font-weight:650;color:#354ca2}
+.study td:first-child{font-weight:550}
+.worked-example{margin:1rem 0;padding:1.1rem;background:#f7f8fb;border:1px solid var(--border);border-radius:12px}
+.worked-example p:last-child{margin-bottom:0}
+.worked-example details{background:white;border:1px solid var(--border)}
+.worked-example ol{padding-left:1.5rem;margin:.7rem 0}
+.worked-example li+li{margin-top:.4rem}
+.remember{background:#e8f4e3;padding:1.1rem 1.25rem;border-radius:12px;margin:1rem 0 1.5rem;color:#285d39}
+.remember h3{margin:0 0 .4rem}
+.paper progress{width:100%;accent-color:var(--blue);margin:0 0 1.3rem}
+.quiz-progress{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.level{font-size:.85rem;font-weight:650;background:#edf1fc;color:#344a91;padding:.35rem .7rem;border-radius:20px;margin-bottom:.6rem}
+.feedback.correct,.feedback.incorrect{padding:1rem;border-radius:10px;margin:1rem 0}
+.feedback.correct{background:#e9f5e5;color:#2d623d}
+.feedback.incorrect{background:#fff0df;color:#87511d}
+.feedback.correct p{margin:.5rem 0 0}
+.study textarea{display:block;width:100%;padding:.85rem;margin:.5rem 0 1rem;border:1px solid #b5bfd5;border-radius:8px;font:inherit;resize:vertical}
